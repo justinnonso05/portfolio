@@ -1,40 +1,42 @@
-import Navbar from "@/components/Navbar";
-import HeroSection from "@/components/HeroSection";
-import FeaturesSection from "@/components/FeaturesSection";
-import HowItWorks from "@/components/HowItWorks";
-import CTASection from "@/components/CTASection";
-import Footer from "@/components/Footer";
+import Hero from '@/components/sections/Hero';
+import SelectedWorks from '@/components/sections/SelectedWorks';
+import Timeline from '@/components/sections/Timeline';
+import StackGrid from '@/components/sections/StackGrid';
+import CTASection from '@/components/sections/CTASection';
+import { profile } from '@/data/data';
+
+export const metadata = {
+  title: 'Justin Chinonso | Backend Engineer',
+  description:
+    'Backend focused fullstack engineer with 4 years of experience building scalable APIs and web applications. Strong in Python, Django, FastAPI and Node.js.',
+};
 
 export default function Home() {
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'Person',
+    name: profile.name,
+    jobTitle: profile.title,
+    url: 'https://justinch.dev',
+    email: profile.email,
+    address: {
+      '@type': 'PostalAddress',
+      addressCountry: profile.location,
+    },
+    sameAs: profile.socials.map(s => s.href),
+  };
+
   return (
-    <main>
-      <div className="hero-container">
-        {/* Background layers */}
-        <div className="hero-stars" />
-        <div className="hero-glow-top" />
-        <div className="hero-glow" />
-        <div className="hero-grid" />
-        <div className="hero-grid-left" />
-        <div className="hero-grid-right" />
-
-        {/* Content above background */}
-        <div className="relative z-10 flex flex-col min-h-screen">
-          <Navbar />
-          <HeroSection />
-        </div>
-      </div>
-
-      {/* Skills */}
-      <FeaturesSection />
-
-      {/* Experience */}
-      <HowItWorks />
-
-      {/* Projects */}
+    <main style={{ background: 'var(--bg)' }}>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
+      <Hero />
+      <SelectedWorks />
+      <Timeline />
+      <StackGrid />
       <CTASection />
-
-      {/* Contact / Footer */}
-      <Footer />
     </main>
   );
 }
