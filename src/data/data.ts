@@ -101,7 +101,7 @@ export const works: Work[] = [
     category: 'AI',
     role: 'Fullstack',
     summary:
-      'An open-source, local-first desktop AI assistant built with Tauri (Rust) and React that executes real-world tasks across the web and operating system. Featuring voice wake-word activation, multi-model LLM routing (Gemini, Groq, Ollama), and an intelligent browser automation engine.',
+      'An open-source, local-first desktop AI assistant built with Tauri (Rust) and React that executes real-world tasks across the web and operating system. Featuring voice wake-word activation, multi-model LLM routing (Gemini, Groq, Ollama), and an intelligent browser automation engine. (In development)',
     stack: ['Tauri', 'Rust', 'React', 'Gemini', 'Groq', 'Ollama'],
     cover: '/projects/parvo.png',
     featured: true,
@@ -205,7 +205,7 @@ export const works: Work[] = [
     summary:
       'AI integrated e-voting web app for the Faculty of Computing, University of Ibadan, with manifesto summarization and Q and A using LangChain and a vector database.',
     stack: ['Next.js', 'LangChain', 'Vector DB'],
-    url: 'https://nacospoll.vercel.app/admin/login',
+    url: 'https://nacospoll.vercel.app',
     cover: '/projects/nacospoll.png',
     featured: true,
   },

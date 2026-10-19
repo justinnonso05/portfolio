@@ -26,7 +26,7 @@ const projects = [
     title: "NACOS Poll",
     desc: "AI-integrated e-voting web app for the Faculty of Computing, University of Ibadan. Built with Next.js, LangChain, and a vector database for intelligent manifesto summarization and Q&A.",
     stack: ["Next.js", "LangChain", "Vector DB"],
-    link: "https://nacospoll.vercel.app/admin/login",
+    link: "https://nacospoll.vercel.app",
     tag: "AI / Fullstack",
     image: "/nacospoll.png",
   },
@@ -94,53 +94,53 @@ export default function CTASection() {
                   className="object-cover"
                 />
               </div>
-              
+
               <div className="p-6 flex flex-col gap-4 flex-1">
                 {/* Icon + tag row */}
                 <div className="flex items-center justify-between">
-                <div
-                  className="w-10 h-10 rounded-xl flex items-center justify-center"
-                  style={{
-                    background: "rgba(255,87,34,0.08)",
-                    color: "var(--accent)",
-                  }}
-                >
-                  {p.icon}
+                  <div
+                    className="w-10 h-10 rounded-xl flex items-center justify-center"
+                    style={{
+                      background: "rgba(255,87,34,0.08)",
+                      color: "var(--accent)",
+                    }}
+                  >
+                    {p.icon}
+                  </div>
+                  <span className="section-badge text-xs">{p.tag}</span>
                 </div>
-                <span className="section-badge text-xs">{p.tag}</span>
+
+                {/* Title */}
+                <h3 className="text-white font-bold text-lg leading-snug">
+                  {p.title}
+                </h3>
+
+                {/* Description */}
+                <p className="text-sm leading-relaxed flex-1" style={{ color: "var(--gray-400)" }}>
+                  {p.desc}
+                </p>
+
+                {/* Stack pills */}
+                <div className="flex flex-wrap gap-2">
+                  {p.stack.map((tech) => (
+                    <span key={tech} className="skill-tag text-xs">
+                      {tech}
+                    </span>
+                  ))}
+                </div>
+
+                {/* Link */}
+                <a
+                  href={p.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-1.5 text-sm font-medium transition-colors duration-200 mt-1"
+                  style={{ color: "var(--accent)" }}
+                >
+                  View Project <ExternalLink size={13} />
+                </a>
               </div>
-
-              {/* Title */}
-              <h3 className="text-white font-bold text-lg leading-snug">
-                {p.title}
-              </h3>
-
-              {/* Description */}
-              <p className="text-sm leading-relaxed flex-1" style={{ color: "var(--gray-400)" }}>
-                {p.desc}
-              </p>
-
-              {/* Stack pills */}
-              <div className="flex flex-wrap gap-2">
-                {p.stack.map((tech) => (
-                  <span key={tech} className="skill-tag text-xs">
-                    {tech}
-                  </span>
-                ))}
-              </div>
-
-              {/* Link */}
-              <a
-                href={p.link}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center gap-1.5 text-sm font-medium transition-colors duration-200 mt-1"
-                style={{ color: "var(--accent)" }}
-              >
-                View Project <ExternalLink size={13} />
-              </a>
             </div>
-          </div>
           ))}
         </div>
       </div>
