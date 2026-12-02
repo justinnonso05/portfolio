@@ -95,6 +95,19 @@ export const experience: Experience[] = [
 
 export const works: Work[] = [
   {
+    slug: 'hotshare',
+    title: 'HotShare',
+    year: 2026,
+    category: 'Fullstack',
+    role: 'Fullstack',
+    summary:
+      'A cross-platform Android and Windows app for direct local file transfers, recursive folders, and encrypted clipboard sync over local Wi-Fi, mobile hotspots, or pocket MiFi with zero cloud servers. Powered by a pure Dart WebSocket byte pipeline achieving 20-40+ MB/s with 12 MB credit-window flow control, automatic offset resumption, Ed25519 QR/PIN pairing, and native OS shell integration.',
+    stack: ['Flutter', 'Dart', 'Android', 'Windows', 'WebSockets', 'Ed25519'],
+    url: 'https://hotshare.justinch.dev/',
+    cover: '/projects/hotshare.png',
+    featured: true,
+  },
+  {
     slug: 'parvo',
     title: 'Parvo',
     year: 2026,
@@ -141,7 +154,7 @@ export const works: Work[] = [
     summary:
       'A full-stack web platform built for a hands-on cybersecurity training academy. Features an interactive Three.js 3D padlock hero canvas, course tracks directory with waitlists, an alumni Hall of Fame for verified CVE writeups, Calendly diagnostic booking, and an admin CMS with Brevo email broadcasts.',
     stack: ['Next.js', 'TypeScript', 'Prisma', 'PostgreSQL', 'Three.js', 'Brevo'],
-    url: 'https://patchedlab.vercel.app/',
+    url: 'https://www.patchedlab.com/',
     cover: '/projects/patchedlab.png',
     featured: true,
   },
