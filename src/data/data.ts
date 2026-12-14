@@ -95,6 +95,19 @@ export const experience: Experience[] = [
 
 export const works: Work[] = [
   {
+    slug: 'cuest',
+    title: 'Cuest',
+    year: 2026,
+    category: 'Fullstack',
+    role: 'Fullstack',
+    summary:
+      'A campus-first survey and research platform for launching targeted studies, business feedback surveys, and campus polls. It connects researchers and creators with verified respondents and provides fraud filtering plus analysis-ready exports.',
+    stack: ['Survey Platform', 'Campus Targeting', 'Rewards', 'Data Exports'],
+    url: 'https://www.cuest.app/',
+    cover: '/projects/cuest.png',
+    featured: true,
+  },
+  {
     slug: 'hotshare',
     title: 'HotShare',
     year: 2026,
@@ -143,7 +156,7 @@ export const works: Work[] = [
     stack: ['Next.js', 'FastAPI', 'Python', 'Tailwind CSS'],
     url: 'https://tippa-frontend.vercel.app/',
     cover: '/projects/tippa.png',
-    featured: true,
+    featured: false,
   },
   {
     slug: 'patchedlab',
